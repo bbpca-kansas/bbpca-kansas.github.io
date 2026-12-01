@@ -1,0 +1,53 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Replace this placeholder with the Firebase Authentication UID of each
+    // trusted administrator. Never list anonymous users as administrators.
+    function isAdmin() {
+      return request.auth != null &&
+        request.auth.token.firebase.sign_in_provider == 'password' &&
+        request.auth.uid in ['5fesX4Z8n0f943wBzvWmcReYL8L2'];
+    }
+
+    function validCounts(data) {
+      return data.keys().hasOnly([
+          'option1Website', 'option2Website', 'option3Website',
+          'option1Facebook', 'option2Facebook', 'option3Facebook',
+          'option1Instagram', 'option2Instagram', 'option3Instagram'
+        ]) &&
+        data.keys().hasAll([
+          'option1Website', 'option2Website', 'option3Website',
+          'option1Facebook', 'option2Facebook', 'option3Facebook',
+          'option1Instagram', 'option2Instagram', 'option3Instagram'
+        ]) &&
+        validCount(data.option1Website) && validCount(data.option2Website) && validCount(data.option3Website) &&
+        validCount(data.option1Facebook) && validCount(data.option2Facebook) && validCount(data.option3Facebook) &&
+        validCount(data.option1Instagram) && validCount(data.option2Instagram) && validCount(data.option3Instagram);
+    }
+
+    function validCount(count) {
+      return count is int && count >= 0 && count <= 1000000000;
+    }
+
+    // A public vote may only increment one website counter by exactly one.
+    function isPublicVote() {
+      let changed = request.resource.data.diff(resource.data).affectedKeys();
+      return request.auth != null &&
+        request.auth.token.firebase.sign_in_provider == 'anonymous' &&
+        changed.size() == 1 &&
+        changed.hasOnly(['option1Website', 'option2Website', 'option3Website']) &&
+        ((changed.hasOnly(['option1Website']) && request.resource.data.option1Website == resource.data.option1Website + 1) ||
+         (changed.hasOnly(['option2Website']) && request.resource.data.option2Website == resource.data.option2Website + 1) ||
+         (changed.hasOnly(['option3Website']) && request.resource.data.option3Website == resource.data.option3Website + 1));
+    }
+
+    match /priorityPolls/{week} {
+      // Collection reads must be allowed for the page's single initial query.
+      allow read: if true;
+      allow update: if week in ['week1', 'week2', 'week3', 'week4'] &&
+        validCounts(request.resource.data) && (isAdmin() || isPublicVote());
+      // Initial documents are created in the Firebase console, not by visitors.
+      allow create, delete: if false;
+    }
+  }
+}
