@@ -1,7 +1,6 @@
-import { fields, calculateResults, loadPolls, loadPoll, vote, signIn, signOut, watchAuth, saveCounts } from "./poll-service.js";
+import { calculateResults, loadPolls, loadPoll, vote } from "./poll-service.js";
 
 const polls = new Map();
-let signedIn = false;
 
 function message(element, text) {
   element.textContent = text;
@@ -39,26 +38,13 @@ function updateResults(poll) {
   if (!voted && !poll.busy) message(poll.status, "");
 }
 
-function fillAdmin(poll) {
-  if (!poll.data) return;
-  poll.baseline = { ...poll.data };
-  fields.forEach(field => { poll.inputs[field].value = poll.data[field]; });
-}
-
-function updateAdmin(poll) {
-  poll.login.hidden = signedIn;
-  poll.editor.hidden = !signedIn;
-  poll.signout.hidden = !signedIn;
-  poll.save.disabled = !poll.data;
-}
-
 function makePoll(card) {
   const id = card.dataset.poll;
   const choices = card.querySelector(".poll-choices");
   const labels = Array.from(choices.children, choice => choice.textContent.trim());
   const controls = card.querySelector(".poll-controls");
   controls.replaceChildren();
-  const poll = { id, labels, buttons: [], options: [], inputs: {}, data: null, baseline: null, busy: false };
+  const poll = { id, labels, buttons: [], options: [], data: null, busy: false };
   labels.forEach((label, index) => {
     const wrapper = document.createElement("div");
     wrapper.className = "poll-option";
@@ -89,103 +75,6 @@ function makePoll(card) {
   poll.status.textContent = "Loading poll results...";
   controls.append(poll.total, poll.status);
 
-  const admin = document.createElement("details");
-  admin.className = "admin";
-  admin.innerHTML = `<summary>Administrative Vote Updates</summary>
-    <p>Administrator sign-in is required to change totals.</p>
-    <form class="admin-login">
-      <label>Email <input type="email" name="email" autocomplete="username" required></label>
-      <label>Password <input type="password" name="password" autocomplete="current-password" required></label>
-      <button class="button button-dark" type="submit">Sign in</button>
-    </form>
-    <form class="admin-editor" hidden></form>
-    <button class="button button-dark admin-signout" type="button" hidden>Sign out</button>
-    <p class="admin-status" role="status"></p>`;
-  controls.append(admin);
-  poll.login = admin.querySelector(".admin-login");
-  poll.editor = admin.querySelector(".admin-editor");
-  poll.signout = admin.querySelector(".admin-signout");
-  poll.adminStatus = admin.querySelector(".admin-status");
-  ["Website", "Facebook", "Instagram"].forEach(source => {
-    const group = document.createElement("fieldset");
-    const legend = document.createElement("legend");
-    legend.textContent = `${source} votes`;
-    group.append(legend);
-    labels.forEach((label, index) => {
-      const field = `option${index + 1}${source}`;
-      const inputLabel = document.createElement("label");
-      inputLabel.textContent = `Option ${index + 1}: ${label}`;
-      const input = document.createElement("input");
-      input.type = "number";
-      input.min = "0";
-      input.max = "1000000000";
-      input.step = "1";
-      input.required = true;
-      inputLabel.append(input);
-      group.append(inputLabel);
-      poll.inputs[field] = input;
-    });
-    poll.editor.append(group);
-  });
-  poll.save = document.createElement("button");
-  poll.save.className = "button button-dark";
-  poll.save.type = "submit";
-  poll.save.textContent = "Save Changes";
-  poll.editor.append(poll.save);
-  poll.login.addEventListener("submit", async event => {
-    event.preventDefault();
-    const button = poll.login.querySelector("button");
-    button.disabled = true;
-    message(poll.adminStatus, "Signing in...");
-    try {
-      await signIn(poll.login.elements.email.value, poll.login.elements.password.value);
-      poll.login.reset();
-      message(poll.adminStatus, "Signed in. Only authorized administrators can save changes.");
-    } catch (error) {
-      console.error("Administrator sign-in failed:", error);
-      message(poll.adminStatus, "Sign-in failed. Check your credentials and connection.");
-    } finally { button.disabled = false; }
-  });
-  poll.signout.addEventListener("click", async () => {
-    try {
-      await signOut();
-      message(poll.adminStatus, "Signed out.");
-    } catch (error) {
-      console.error("Sign-out failed:", error);
-      message(poll.adminStatus, "Sign-out failed. Please try again.");
-    }
-  });
-  poll.editor.addEventListener("submit", async event => {
-    event.preventDefault();
-    const changes = Object.fromEntries(fields.map(field => [field, Number(poll.inputs[field].value)]));
-    poll.save.disabled = true;
-    message(poll.adminStatus, "Saving changes...");
-    try {
-      const saved = await saveCounts(id, poll.baseline, changes);
-      if (!saved) {
-        message(poll.adminStatus, "No changes to save.");
-        poll.save.disabled = false;
-        return;
-      }
-    } catch (error) {
-      console.error("Saving poll totals failed:", error);
-      message(poll.adminStatus, `Changes were not saved: ${error.message}`);
-      poll.save.disabled = false;
-      return;
-    }
-    try {
-      poll.data = await loadPoll(id);
-      updateResults(poll);
-      fillAdmin(poll);
-      message(poll.adminStatus, "Changes saved.");
-    } catch (error) {
-      console.error("Refreshing poll totals failed:", error);
-      message(poll.adminStatus, "Changes were saved, but results could not be refreshed. Reload the page before editing again.");
-      return;
-    }
-    poll.save.disabled = false;
-  });
-  updateAdmin(poll);
   return poll;
 }
 
@@ -238,7 +127,6 @@ async function submitVote(poll, option) {
     poll.data = await loadPoll(poll.id);
     updateResults(poll);
     if (!statusSaved) message(poll.status, "Your vote was counted, but this browser could not save its vote status.");
-    // Do not replace an administrator's in-progress edits.
   } catch (error) {
     console.error("Refreshing poll results failed:", error);
     updateResults(poll);
@@ -264,17 +152,10 @@ try {
     poll.data = data[id];
     message(poll.status, "");
     updateResults(poll);
-    fillAdmin(poll);
-    updateAdmin(poll);
   }
-  await watchAuth(user => {
-    signedIn = Boolean(user);
-    polls.forEach(updateAdmin);
-  });
 } catch (error) {
   console.error("Poll setup or loading failed:", error);
   polls.forEach(poll => {
     message(poll.status, `Poll results are unavailable: ${error.message}`);
-    message(poll.adminStatus, "Administrative updates are unavailable. Check the Firebase setup and reload the page.");
   });
 }
