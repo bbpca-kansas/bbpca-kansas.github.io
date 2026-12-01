@@ -487,6 +487,119 @@ h2 em {
   gap: 0.8rem;
 }
 
+.founder-section {
+  padding: 6.2rem 7.1% 7rem;
+  background: var(--paper-deep);
+}
+
+.founder-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 1.5rem 12%;
+  max-width: 1100px;
+  margin: 0 auto;
+  list-style: none;
+  cursor: pointer;
+}
+
+.founder-summary::-webkit-details-marker {
+  display: none;
+}
+
+.founder-summary .section-label {
+  grid-column: 1 / -1;
+}
+
+.founder-heading {
+  max-width: 470px;
+  font-family: var(--serif);
+  font-size: clamp(2.5rem, 4.2vw, 4rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.founder-heading em {
+  color: var(--coral);
+}
+
+.founder-summary-copy {
+  align-self: start;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.founder-toggle {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: 0.75rem;
+  justify-self: start;
+  margin-top: 0.35rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid rgba(23, 26, 30, 0.24);
+  border-radius: 99px;
+  background: rgba(246, 243, 235, 0.62);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.founder-summary:hover .founder-toggle {
+  border-color: var(--coral);
+  background: var(--paper);
+}
+
+.founder-close-label,
+.founder-disclosure[open] .founder-open-label {
+  display: none;
+}
+
+.founder-disclosure[open] .founder-close-label {
+  display: inline;
+}
+
+.founder-toggle-icon {
+  color: var(--coral);
+  transition: transform 160ms ease;
+}
+
+.founder-disclosure[open] .founder-toggle-icon {
+  transform: rotate(180deg);
+}
+
+.founder-content {
+  max-width: 760px;
+  margin: 2rem auto 0;
+  padding-top: 1.75rem;
+  border-top: 1px solid rgba(23, 26, 30, 0.16);
+}
+
+.founder-copy {
+  align-self: start;
+  max-width: 100%;
+}
+
+.founder-copy p {
+  margin-bottom: 1.1rem;
+  color: var(--muted-ink);
+  font-size: 0.89rem;
+  line-height: 1.8;
+}
+
+.founder-copy .founder-closing {
+  margin: 1.7rem 0 0;
+  padding: 1.1rem 1.3rem;
+  border-left: 3px solid var(--coral);
+  background: rgba(246, 243, 235, 0.72);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
 .goals-section {
   padding: 6rem 7.1%;
   background: var(--paper);
@@ -1771,6 +1884,34 @@ h2 em {
 
   .intro-content h2 {
     font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+
+  .founder-section {
+    padding: 4.5rem 6%;
+  }
+
+  .founder-summary {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .founder-content {
+    margin-top: 1.5rem;
+    padding-top: 1.4rem;
+  }
+
+  .founder-summary .section-label {
+    grid-column: auto;
+  }
+
+  .founder-heading {
+    max-width: 600px;
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+
+  .founder-summary-copy,
+  .founder-toggle {
+    grid-column: auto;
   }
 
   .intro-proof-points {
