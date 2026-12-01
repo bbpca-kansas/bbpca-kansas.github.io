@@ -89,26 +89,25 @@ security rules must be published separately in Firebase: pushing this repository
 does not deploy them. For local testing, use a local HTTP server rather than
 opening the page as a file, and authorize localhost in Firebase.
 
-Test a vote, reload the page to check the browser limit, and test that a signed-in
-administrator can update totals. Confirm that a non-admin cannot update social
-counts. Use a separate test Firebase project for experiments so real totals are
-not altered.
+Test a vote, reload the page to check the browser limit, and confirm that a
+non-admin cannot update social counts. Use a separate test Firebase project
+for experiments so real totals are not altered.
 
 ## 8. Enter Facebook and Instagram results
 
-After each social poll closes, open that week's **Administrative Vote Updates**
-and sign in with the administrator account. Enter the **final cumulative**
-Facebook and Instagram counts for each corresponding option, not the increase
-since the last update. Website counts can also be corrected here if necessary.
-Select **Save Changes** and check the public combined totals. The three sources
-are added per option, and each percentage uses the sum of all options as its
-denominator. Votes from the same person on different platforms are counted
-separately. Sign out on shared devices.
+After each social poll closes, sign in to the Firebase console with an account
+that has access to the project. Open **Firestore Database > Data**, select
+`priorityPolls`, and then select the relevant `week1` through `week4` document.
+Use the edit icon beside each Facebook or Instagram field to enter its **final
+cumulative** count for that option, not the increase since the last update.
+Save each field as a whole number. Check the public combined totals after
+refreshing the poll page. Website counts can also be corrected in the console,
+but coordinate with other volunteers and avoid overwriting new website votes.
 
-Only fields you changed are written. If a changed field was updated by someone
-else since it was loaded, the save is refused rather than overwriting it.
-Reload the page and re-enter your intended changes. Results are fetched once
-when the page opens and refreshed after a vote or save; they are not live.
+The three sources are added per option, and each percentage uses the sum of all
+options as its denominator. Votes from the same person on different platforms
+are counted separately. Results are fetched once when the page opens and
+refreshed after a vote; they are not live.
 
 While a website vote is being sent, the browser records a pending marker so a
 reload cannot send another vote accidentally. If a page is closed or a

@@ -20,17 +20,9 @@
       .poll-option button { display: block; width: 100%; text-align: left; cursor: pointer; white-space: normal; }
       .poll-option button:disabled { cursor: not-allowed; opacity: 0.7; }
       .poll-option progress { display: block; width: 100%; height: 1rem; margin-top: 0.5rem; accent-color: var(--green); }
-      .poll-result, .poll-status, .admin-status { margin: 0.4rem 0; }
-      .poll-status, .admin-status { font-weight: 700; }
-      .admin { margin-top: 1.5rem; padding: 1rem; border: 1px solid var(--muted-ink); border-radius: 0.65rem; }
-      .admin summary { font-weight: 700; cursor: pointer; }
-      .admin form { margin-top: 1rem; }
-      .admin label { display: block; margin: 0.8rem 0 0.25rem; font-weight: 700; }
-      .admin input { width: 100%; max-width: 22rem; padding: 0.6rem; border: 1px solid var(--muted-ink); border-radius: 0.25rem; font: inherit; }
-      .admin fieldset { margin: 1rem 0; border: 1px solid var(--muted-ink); }
-      .admin legend { font-weight: 700; }
-      .admin button { cursor: pointer; }
-      .polls button:focus-visible, .polls input:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+      .poll-result, .poll-status { margin: 0.4rem 0; }
+      .poll-status { font-weight: 700; }
+      .polls button:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
       @media (max-width: 700px) { .polls { padding: 2.5rem 6% 4rem; } .poll-card { padding: 1.2rem; } }
     </style>
     <script type="module" src="poll-page.js"></script>

@@ -2,6 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const vm = require('node:vm');
 
 // Load the browser module without requiring a package-wide module type change.
 const serviceText = fs.readFileSync(path.join(__dirname, '..', 'poll-service.js'), 'utf8')
@@ -31,3 +32,50 @@ test('handles empty polls and rejects invalid stored totals', async () => {
     assert.throws(() => calculateResults({ ...data, option1Website: invalid }));
   }
 });
+
+test('poll cards show voting and results without administrative controls', async () => {
+  const { fields, calculateResults } = await service;
+  const counts = Object.fromEntries(fields.map(field => [field, 0]));
+  counts.option1Facebook = 3;
+  const controls = element('div');
+  const choices = { children: ['First', 'Second', 'Third'].map(textContent => ({ textContent })) };
+  const card = {
+    dataset: { poll: 'week1' },
+    querySelector(selector) {
+      return selector === '.poll-choices' ? choices : controls;
+    }
+  };
+  const document = {
+    createElement: element,
+    querySelectorAll: () => [card]
+  };
+  const script = fs.readFileSync(path.join(__dirname, '..', 'poll-page.js'), 'utf8')
+    .replace(/^import .*;\s*/, '');
+  await vm.runInNewContext(`(async () => { ${script} })()`, {
+    document,
+    window: { addEventListener() {} },
+    localStorage: { getItem: () => null },
+    console,
+    calculateResults,
+    loadPolls: async () => ({ week1: counts }),
+    loadPoll: async () => counts,
+    vote: async () => {}
+  });
+
+  assert.equal(controls.children.filter(child => child.tagName === 'div').length, 3);
+  assert.equal(controls.children.some(child => child.tagName === 'details'), false);
+  assert.equal(controls.children[0].children[0].disabled, false);
+  assert.equal(controls.children[0].children[2].textContent, '3 votes (100%)');
+  assert.equal(controls.children[3].textContent, 'Total combined votes: 3');
+});
+
+function element(tagName) {
+  return {
+    tagName,
+    children: [],
+    append(...children) { this.children.push(...children); },
+    replaceChildren(...children) { this.children = children; },
+    addEventListener() {},
+    setAttribute() {}
+  };
+}
