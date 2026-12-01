@@ -1,0 +1,33 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+// Load the browser module without requiring a package-wide module type change.
+const serviceText = fs.readFileSync(path.join(__dirname, '..', 'poll-service.js'), 'utf8')
+  .replace('import { firebaseConfig } from "./firebase-config.js";', 'const firebaseConfig = {};');
+const service = import(`data:text/javascript;base64,${Buffer.from(serviceText).toString('base64')}`);
+
+test('combines all sources and calculates percentages', async () => {
+  const { fields, calculateResults } = await service;
+  const data = Object.fromEntries(fields.map(field => [field, 0]));
+  Object.assign(data, {
+    option1Website: 2, option1Facebook: 3, option1Instagram: 1,
+    option2Website: 1, option2Facebook: 2, option3Instagram: 1
+  });
+  assert.deepEqual(calculateResults(data), {
+    options: [6, 3, 1], total: 10, percentages: [60, 30, 10]
+  });
+});
+
+test('handles empty polls and rejects invalid stored totals', async () => {
+  const { fields, calculateResults, validCounts } = await service;
+  const data = Object.fromEntries(fields.map(field => [field, 0]));
+  assert.deepEqual(calculateResults(data), {
+    options: [0, 0, 0], total: 0, percentages: [0, 0, 0]
+  });
+  for (const invalid of [-1, 0.5, '2', 1000000001, undefined]) {
+    assert.equal(validCounts({ ...data, option1Website: invalid }), false);
+    assert.throws(() => calculateResults({ ...data, option1Website: invalid }));
+  }
+});

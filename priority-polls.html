@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore and participate in BBPCA's 2027 Priority Poll Series.">
+    <meta name="theme-color" content="#f6f3eb">
+    <link rel="canonical" href="https://bbpca-kansas.github.io/priority-polls.html">
+    <link rel="icon" type="image/jpeg" href="assets/bbpca-profile-thumbnail.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <title>2027 Priority Poll Series | BBPCA</title>
+    <style>
+      .polls { max-width: 1000px; margin: 0 auto; padding: 3rem 7.1% 6rem; }
+      .polls-heading h1 { margin: 1.15rem 0 1rem; font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -0.05em; line-height: 1.08; }
+      .polls-heading p, .poll-card p { line-height: 1.7; }
+      .poll-card { margin-top: 2rem; padding: 1.6rem; border: 1px solid rgba(23, 26, 30, 0.1); border-radius: 0.65rem; background: #fff; box-shadow: 0 8px 24px rgba(23, 26, 30, 0.07); }
+      .poll-card h2 { margin: 0.5rem 0; font-size: 1.7rem; }
+      .poll-image { display: block; width: min(100%, 24rem); height: auto; margin: 1rem auto; }
+      .poll-option { margin: 1.25rem 0; }
+      .poll-option button { display: block; width: 100%; text-align: left; cursor: pointer; white-space: normal; }
+      .poll-option button:disabled { cursor: not-allowed; opacity: 0.7; }
+      .poll-option progress { display: block; width: 100%; height: 1rem; margin-top: 0.5rem; accent-color: var(--green); }
+      .poll-result, .poll-status, .admin-status { margin: 0.4rem 0; }
+      .poll-status, .admin-status { font-weight: 700; }
+      .admin { margin-top: 1.5rem; padding: 1rem; border: 1px solid var(--muted-ink); border-radius: 0.65rem; }
+      .admin summary { font-weight: 700; cursor: pointer; }
+      .admin form { margin-top: 1rem; }
+      .admin label { display: block; margin: 0.8rem 0 0.25rem; font-weight: 700; }
+      .admin input { width: 100%; max-width: 22rem; padding: 0.6rem; border: 1px solid var(--muted-ink); border-radius: 0.25rem; font: inherit; }
+      .admin fieldset { margin: 1rem 0; border: 1px solid var(--muted-ink); }
+      .admin legend { font-weight: 700; }
+      .admin button { cursor: pointer; }
+      .polls button:focus-visible, .polls input:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+      @media (max-width: 700px) { .polls { padding: 2.5rem 6% 4rem; } .poll-card { padding: 1.2rem; } }
+    </style>
+    <script type="module" src="poll-page.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Kansas Beauty and Barber Professionals Consumer Advocates home">
+        <img class="brand-logo" src="assets/bbpca-profile-thumbnail.jpg" alt="">
+        <span class="brand-name">Kansas Beauty &amp; Barber<br>Consumer Advocates</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="./">Home</a>
+        <a href="resources.html">Resource library</a>
+        <a href="consumer-watch.html">Consumer watch</a>
+        <a href="2027-priorities.html">2027 priorities</a>
+        <a href="/priority-polls.html" aria-current="page">2027 Priority Polls</a>
+        <a href="https://forms.gle/TMVUTo8ksJBRV3kx7" target="_blank" rel="noopener noreferrer">Volunteer or submit content</a>
+        <a class="nav-cta" href="advocacy-action-center.html">Take action</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary aria-label="Open navigation menu"><span></span><span></span></summary>
+        <nav aria-label="Mobile navigation">
+          <a href="./">Home</a>
+          <a href="resources.html">Resource library</a>
+          <a href="consumer-watch.html">Consumer watch</a>
+          <a href="2027-priorities.html">2027 priorities</a>
+          <a href="/priority-polls.html" aria-current="page">2027 Priority Polls</a>
+          <a href="https://forms.gle/TMVUTo8ksJBRV3kx7" target="_blank" rel="noopener noreferrer">Volunteer or submit content</a>
+          <a class="nav-cta" href="advocacy-action-center.html">Take action</a>
+        </nav>
+      </details>
+    </header>
+    <main class="polls" id="main">
+      <header class="polls-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Kansas consumer advocacy</p>
+        <h1>2027 Priority Poll Series</h1>
+        <h2>Help Shape Our 2027 Legislative Priorities</h2>
+        <p>Over the past several weeks, Kansas Beauty &amp; Barber Professionals Consumer Advocates (BBPCA) has been conducting a Priority Poll Series on Facebook and Instagram to hear directly from licensed professionals, students, instructors, shop owners, and consumers.</p>
+        <p>The purpose of these polls is to identify which issues matter most as we prepare our 2027 legislative agenda.</p>
+        <p>Visitors may also participate directly on this website. Results from Facebook, Instagram, and website votes are combined to provide a broader picture of community priorities.</p>
+        <p>These are combined votes, not necessarily unique participants. Browser storage limits repeat voting on this device; it cannot prevent voting from another browser or device.</p>
+      </header>
+      <noscript><p>JavaScript is required to see results and vote.</p></noscript>
+      <article class="poll-card" data-poll="week1">
+        <p class="eyebrow">Week 1</p>
+        <h2>Training &amp; Education Standards</h2>
+        <img class="poll-image" src="assets/IMG_8696.PNG" alt="Week 1 priority poll: training and education standards" width="768" height="768">
+        <p>As we prepare our 2027 legislative goals for Kansas beauty and barbering, we want to hear from you first. Right now Kansas requires 1,500 hours for cosmetology and only 350 hours for manicuring. Where should we focus our efforts on training standards?</p>
+        <ol class="poll-choices">
+          <li>Protect the 1,500-hour cosmetology rule (or add hours)</li>
+          <li>Increase the 350-hour requirement for manicuring</li>
+          <li>Push hard for BOTH in 2027</li>
+        </ol>
+        <div class="poll-controls"><p>Poll results and voting are unavailable until JavaScript loads.</p></div>
+      </article>
+      <article class="poll-card" data-poll="week2">
+        <p class="eyebrow">Week 2</p>
+        <h2>Niche Services (Lashes, Waxing, Braiding &amp; Extensions)</h2>
+        <img class="poll-image" src="assets/IMG_8697.PNG" alt="Week 2 priority poll: niche services and safety" width="768" height="768" loading="lazy">
+        <p>National groups are pushing to remove services such as eyelash extensions, waxing, sugaring, weaving, twisting, locking, and braiding from cosmetology and esthetics licensing. How should Kansas handle these services?</p>
+        <ol class="poll-choices">
+          <li>Keep them strictly under Cosmetology and Esthetics licenses</li>
+          <li>Create a regulated, inspected specialty license tier</li>
+          <li>Require clear "Unlicensed" signs if exempted</li>
+        </ol>
+        <div class="poll-controls"><p>Poll results and voting are unavailable until JavaScript loads.</p></div>
+      </article>
+      <article class="poll-card" data-poll="week3">
+        <p class="eyebrow">Week 3</p>
+        <h2>Unregulated Shops &amp; KDHE Oversight</h2>
+        <img class="poll-image" src="assets/IMG_8698.PNG" alt="Week 3 priority poll: unregulated shops and KDHE oversight" width="768" height="768" loading="lazy">
+        <p>Exempt braiders and threaders currently download a sanitation self-test but do not submit it to the state. Kansas also does not maintain a registry of exempt shops or track salon infections. Which improvement matters most?</p>
+        <ol class="poll-choices">
+          <li>Require submitting the KDHE self-test</li>
+          <li>Create a state registry of exempt shops</li>
+          <li>Track salon and barber infections statewide</li>
+        </ol>
+        <div class="poll-controls"><p>Poll results and voting are unavailable until JavaScript loads.</p></div>
+      </article>
+      <article class="poll-card" data-poll="week4">
+        <p class="eyebrow">Week 4</p>
+        <h2>How You Want to Take Action in 2027</h2>
+        <img class="poll-image" src="assets/IMG_8699.PNG" alt="Week 4 priority poll: how will you take action in 2027?" width="768" height="768" loading="lazy">
+        <p>Repealing SB 30, protecting training standards, and requiring consumer disclosure will take community involvement. Which action are you personally willing to take?</p>
+        <ol class="poll-choices">
+          <li>Sign and share our official 2027 petition</li>
+          <li>Contact my Kansas Representative or Senator</li>
+          <li>Share advocacy graphics on social media</li>
+        </ol>
+        <div class="poll-controls"><p>Poll results and voting are unavailable until JavaScript loads.</p></div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <a class="footer-brand" href="./">Kansas Beauty and Barber Professionals Consumer Advocates</a>
+      <a href="mailto:bbpconsumeradvocates@gmail.com">bbpconsumeradvocates@gmail.com</a>
+      <a href="2027-priorities.html">2027 Legislative &amp; Public Health Priorities</a>
+      <a href="#main" class="back-top">Back to top ↑</a>
+      <p class="site-disclaimer"><strong>Legal disclaimer:</strong> BBPCA is not a law firm and does not provide legal advice or legal services. This website offers general information for educational purposes only; it may not be current or complete and is not a substitute for advice from a licensed attorney familiar with your situation. Visiting this site or contacting BBPCA does not create an attorney-client relationship. Please do not send confidential information expecting it to be protected by attorney-client privilege.</p>
+    </footer>
+  </body>
+</html>
