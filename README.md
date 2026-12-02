@@ -31,6 +31,25 @@ searchable. Commit the reviewed index with the content changes. Run
 `python scripts/build-search-index.py --check` to check for an outdated index; without rebuilding,
 search results may be stale. Changes made directly on GitHub also require an index update.
 
+## Link monitoring
+
+The **Check website links** GitHub Actions workflow runs daily at approximately 06:17 UTC and can
+also be started from the Actions tab with **Run workflow**. It checks live page links, generated
+article-share links, and URLs in the article and source data on the default branch. It checks
+HTTP(S) URLs, not email addresses or form submissions. The run summary
+lists affected URLs and the pages or articles where they appear. HTTP 404/410, unresolved domains
+after a retry, and missing internal anchors fail the run.
+Blocks such as HTTP 403, rate limits, timeouts, TLS errors, and server errors are listed for manual review
+without failing the run; an automated check cannot verify those links. Some sites may return a
+successful status for an error page, so a passing check is not a guarantee.
+
+To receive failure emails, watch the repository and configure **System → Actions → Email** and
+**Only notify for failed workflows** in [GitHub notification settings](https://github.com/settings/notifications).
+Check those settings and your email address; adding this workflow does not enable emails for you.
+Scheduled runs can be delayed, and GitHub can disable schedules after repository inactivity. Run
+`python scripts/check-links.py` locally with Python and Node.js installed, or run its focused tests
+with `python tests/check-links.test.py`.
+
 The **From the campaign** section displays articles and infographics newest first by default.
 The index and cards can also be sorted by number or title, and page controls show nine entries per page.
 Article 30 uses its first successful website deployment time because its original posting time is unconfirmed.
