@@ -119,7 +119,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "The independent Kansas Board of Barbering and its licensing and regulatory responsibilities."
       }
     ]
@@ -203,8 +203,8 @@ window.articleSources = [
         "supports": "Barb Wasinger's service as a Kansas state representative for House District 111."
       },
       {
-        "name": "Kansas Governmental Ethics Commission Campaign Finance Reports",
-        "url": "https://ethics.ks.gov/campaign-finance-reports/",
+        "name": "Kansas Public Disclosure Commission Campaign Finance Reports",
+        "url": "https://kpdc.kansas.gov/campaign-finance/view-submitted-forms-and-reports/",
         "supports": "Official campaign finance filings and contribution disclosures."
       },
       {
@@ -288,8 +288,8 @@ window.articleSources = [
         "supports": "Government and regulatory frameworks for AI governance, risk management, and oversight."
       },
       {
-        "name": "White House Blueprint for an AI Bill of Rights",
-        "url": "https://www.whitehouse.gov/ostp/ai-bill-of-rights/",
+        "name": "White House Blueprint for an AI Bill of Rights (2022 archive)",
+        "url": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/",
         "supports": "Human oversight, accountability, and public policy approaches to AI governance."
       },
       {
@@ -309,7 +309,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Approved Schools",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/schools/",
         "supports": "Recognition of licensed cosmetology schools operating in Kansas."
       },
       {
@@ -353,8 +353,8 @@ window.articleSources = [
         "supports": "Background information regarding KPI and reported relationships with broader free-market advocacy networks."
       },
       {
-        "name": "InfluenceWatch - Kansas Justice Institute",
-        "url": "https://www.influencewatch.org/non-profit/kansas-justice-institute/",
+        "name": "Kansas Justice Institute - About Us",
+        "url": "https://kansasjusticeinstitute.org/about-us/",
         "supports": "Relationship between KJI and KPI and KJI's role as a litigation-focused organization."
       },
       {
@@ -369,12 +369,12 @@ window.articleSources = [
     "sources": [
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "The Board regulates cosmetologists, estheticians, nail technicians, electrologists, body art practitioners, and related license categories in Kansas."
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "The Board of Barbering operates as a separate licensing authority for barbers in Kansas."
       },
       {
@@ -389,7 +389,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Professional categories operating under KBOC oversight and regulatory authority."
       }
     ]
@@ -424,7 +424,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Independent existence and authority of the Kansas Board of Barbering."
       }
     ]
@@ -449,7 +449,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "State licensure requirements and professional credentialing for cosmetologists."
       },
       {
@@ -509,7 +509,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Regulatory oversight of cosmetology-related services and public protection functions."
       },
       {
@@ -589,23 +589,23 @@ window.articleSources = [
     "sources": [
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Current leadership of the Kansas Board of Cosmetology and agency information."
       },
       {
         "name": "Kansas Board of Cosmetology License Verification System",
-        "url": "https://www.kansas.gov/kboc/LicenseVerification/",
+        "url": "https://kboc.kansas.gov/verify/",
         "supports": "Verification that Breanna Bell holds a Kansas cosmetology license."
       },
       {
         "name": "Office of Kansas Governor Laura Kelly",
-        "url": "https://governor.kansas.gov",
+        "url": "https://www.governor.ks.gov/",
         "supports": "Governor's authority over executive appointments and state agency leadership."
       },
       {
-        "name": "Kansas Board of Cosmetology Annual Reports",
-        "url": "https://kboc.ks.gov/resources/publications",
-        "supports": "Board oversight responsibilities and licensee population statistics."
+        "name": "Kansas Board of Cosmetology FY 2025 Budget Narrative",
+        "url": "https://budget.kansas.gov/wp-content/uploads/149-Cosmetology-Narrative-FY2025.pdf",
+        "supports": "Board oversight responsibilities and historical licensee population statistics."
       }
     ]
   },
@@ -624,7 +624,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Inspection authority, sanitation standards, professional oversight, and regulatory compliance."
       },
       {
@@ -634,7 +634,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Licensing verification, inspection oversight, and enforcement activities."
       },
       {
@@ -659,7 +659,7 @@ window.articleSources = [
       },
       {
         "name": "National Conference of State Legislatures (Occupational Licensing)",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "National trends in occupational licensing reform and debates over professional standards."
       },
       {
@@ -709,7 +709,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Existing 1,500-hour cosmetology education requirements and regulatory oversight framework."
       }
     ]
@@ -724,7 +724,7 @@ window.articleSources = [
       },
       {
         "name": "Cosmetology Licensure Compact",
-        "url": "https://cosmetologycompact.com",
+        "url": "https://cosmetologycompact.gov/",
         "supports": "Overview of the interstate cosmetology compact and participating states."
       },
       {
@@ -739,7 +739,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Kansas cosmetology licensing administration and regulatory participation."
       }
     ]
@@ -769,7 +769,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Existing education, sanitation, and licensing requirements for cosmetology professionals."
       }
     ]
@@ -779,12 +779,12 @@ window.articleSources = [
     "sources": [
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Licensing oversight, inspections, sanitation standards, and professional discipline."
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Education requirements, consumer protection standards, and regulated professional practice."
       },
       {
@@ -794,7 +794,7 @@ window.articleSources = [
       },
       {
         "name": "National Conference of State Legislatures Occupational Licensing Resources",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "Consumer protection purposes of occupational licensing systems."
       },
       {
@@ -824,7 +824,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Licensing as a professional credential required to legally perform regulated services."
       },
       {
@@ -854,7 +854,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Licensing requirements and legal authorization to practice regulated services."
       },
       {
@@ -884,7 +884,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Licensing requirements, inspections, curriculum standards, and regulatory oversight."
       },
       {
@@ -924,7 +924,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Kansas cosmetology curriculum requirements, licensure standards, and scope-of-practice regulations."
       },
       {
@@ -939,12 +939,12 @@ window.articleSources = [
     "sources": [
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Regulatory oversight, licensing standards, and consumer protection functions within the beauty industry."
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Licensing requirements and public protection functions of barber regulation."
       },
       {
@@ -954,7 +954,7 @@ window.articleSources = [
       },
       {
         "name": "National Conference of State Legislatures Occupational Licensing Resources",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "The role of occupational licensing in protecting consumers and maintaining professional standards."
       },
       {
@@ -994,12 +994,12 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Licensing requirements, inspections, consumer protections, and cosmetology regulation in Kansas."
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Barber licensing requirements and regulatory oversight."
       },
       {
@@ -1049,12 +1049,12 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Consumer information regarding cosmetology licensing, professional standards, inspections, and regulatory oversight."
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Barbering licensing requirements and consumer protections."
       },
       {
@@ -1084,7 +1084,7 @@ window.articleSources = [
       },
       {
         "name": "National Conference of State Legislatures Occupational Licensing Resources",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "National discussions concerning board consolidations and occupational licensing reform."
       },
       {
@@ -1114,17 +1114,17 @@ window.articleSources = [
     "sources": [
       {
         "name": "National Conference of State Legislatures - Occupational Licensing Final Report",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "National debate regarding occupational licensing reform and the role of professional boards."
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Licensing oversight, consumer protection, inspections, and regulation of cosmetology professions."
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Independent licensing and regulation of barbering professions."
       },
       {
@@ -1164,17 +1164,17 @@ window.articleSources = [
       },
       {
         "name": "National Conference of State Legislatures Occupational Licensing Resources",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "National discussions regarding occupational licensing reform and regulatory restructuring."
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Professional oversight, licensing standards, and public protection functions."
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Independent regulatory oversight for barbering professions."
       },
       {
@@ -1209,12 +1209,12 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "The Kansas Board of Barbering currently operates as an independent licensing and regulatory board."
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "The Kansas Board of Cosmetology currently operates as a separate licensing and regulatory board."
       }
     ]
@@ -1224,7 +1224,7 @@ window.articleSources = [
     "sources": [
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Structure and authority of the Kansas Board of Barbering."
       },
       {
@@ -1234,7 +1234,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Barbering Statutes",
-        "url": "https://www.kansas.gov/kbob/statutes.html",
+        "url": "https://kbob.kansas.gov/statutes/",
         "supports": "Barber licensing, training, and regulatory requirements."
       },
       {
@@ -1259,12 +1259,12 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Kansas cosmetology curriculum, licensure requirements, and scope of practice."
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Current regulation of cosmetology professions in Kansas."
       },
       {
@@ -1294,7 +1294,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Constitution - Governor Term Limits",
-        "url": "https://www.ksrevisor.org/statutes/constitution/kscon.html",
+        "url": "https://www.ksrevisor.gov/kanconst.html",
         "supports": "Governor Laura Kelly's term-limited status."
       },
       {
@@ -1304,7 +1304,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Regulatory structure and authority of the Kansas Board of Cosmetology."
       }
     ]
@@ -1344,12 +1344,12 @@ window.articleSources = [
     "sources": [
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Kansas cosmetology training requirements, sanitation standards, inspections, and professional oversight."
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Barber education, licensure, and regulatory standards in Kansas."
       },
       {
@@ -1364,7 +1364,7 @@ window.articleSources = [
       },
       {
         "name": "National Conference of State Legislatures Occupational Licensing Resources",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "National debate surrounding occupational licensing reform and professional regulation."
       },
       {
@@ -1448,8 +1448,8 @@ window.articleSources = [
         "supports": "Existence of the Kansas Board of Cosmetology Fee Fund financed through licensing and regulatory fees."
       },
       {
-        "name": "Kansas Board of Cosmetology Annual Reports",
-        "url": "https://kboc.ks.gov/resources/publications",
+        "name": "Kansas Board of Cosmetology FY 2025 Budget Narrative",
+        "url": "https://budget.kansas.gov/wp-content/uploads/149-Cosmetology-Narrative-FY2025.pdf",
         "supports": "Board operations funded through fees collected from regulated professionals and establishments."
       },
       {
@@ -1464,12 +1464,12 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Structure, authority, and oversight responsibilities of the Board."
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Existence of a separate fee-supported occupational licensing board for barbering."
       },
       {
@@ -1504,7 +1504,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Independent existence of the Kansas Board of Barbering as a separate regulatory entity."
       }
     ]
@@ -1574,7 +1574,7 @@ window.articleSources = [
       },
       {
         "name": "National Conference of State Legislatures Occupational Licensing Resources",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "Background information about occupational licensing systems and regulatory reform debates."
       }
     ]
@@ -1699,7 +1699,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "1,500-hour cosmetology curriculum requirements and regulated scope of practice."
       },
       {
@@ -1729,7 +1729,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Existing cosmetology licensing requirements, sanitation standards, inspections, and regulation of hair-removal services."
       },
       {
@@ -1749,7 +1749,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Regulatory authority over licensed cosmetology practices and public health protections."
       }
     ]
@@ -1769,7 +1769,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology",
-        "url": "https://kboc.ks.gov",
+        "url": "https://www.kansas.gov/kboc/",
         "supports": "Verification of Executive Director Breanna Bell and Kansas cosmetology regulatory structure."
       },
       {
@@ -1794,7 +1794,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Cosmetology Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Kansas 1,500-hour cosmetology curriculum and professional licensing standards."
       },
       {
@@ -1914,7 +1914,7 @@ window.articleSources = [
       },
       {
         "name": "National Conference of State Legislatures Occupational Licensing Resources",
-        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report-assessing-state-policies-and-practices",
+        "url": "https://www.ncsl.org/labor-and-employment/occupational-licensing-final-report",
         "supports": "Background on occupational licensing governance and regulatory reform."
       },
       {
@@ -1948,8 +1948,8 @@ window.articleSources = [
         "supports": "Establishes the Kansas Board of Cosmetology Fee Fund and confirms agency funding through licensing-related fees."
       },
       {
-        "name": "Kansas Board of Cosmetology Annual Budget Reports",
-        "url": "https://kboc.ks.gov/resources/publications",
+        "name": "Kansas Board of Cosmetology FY 2025 Budget Narrative",
+        "url": "https://budget.kansas.gov/wp-content/uploads/149-Cosmetology-Narrative-FY2025.pdf",
         "supports": "Board operations funded primarily through fees paid by licensees and regulated establishments."
       },
       {
@@ -1959,7 +1959,7 @@ window.articleSources = [
       },
       {
         "name": "Kansas Board of Barbering",
-        "url": "https://www.kansas.gov/kbob/",
+        "url": "https://kbob.kansas.gov/",
         "supports": "Existence of the Kansas Board of Barbering as a separate state licensing board."
       },
       {
@@ -1993,8 +1993,8 @@ window.articleSources = [
         "supports": "The importance of human oversight, governance, accountability, and ethical AI deployment."
       },
       {
-        "name": "White House Blueprint for an AI Bill of Rights",
-        "url": "https://www.whitehouse.gov/ostp/ai-bill-of-rights/",
+        "name": "White House Blueprint for an AI Bill of Rights (2022 archive)",
+        "url": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/",
         "supports": "Human-centered AI governance principles and protections for people affected by automated systems."
       },
       {
@@ -2033,8 +2033,8 @@ window.articleSources = [
         "supports": "Government agencies can establish governance, oversight, and risk-management frameworks for AI systems."
       },
       {
-        "name": "White House Office of Science and Technology Policy - AI Governance Resources",
-        "url": "https://www.whitehouse.gov/ostp/ai-bill-of-rights/",
+        "name": "White House Office of Science and Technology Policy - AI Blueprint (2022 archive)",
+        "url": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/",
         "supports": "Public policy tools and regulatory frameworks exist for managing AI impacts on workers and consumers."
       },
       {
@@ -2063,18 +2063,18 @@ window.articleSources = [
         "supports": "Official agency budget information. Refer to the report for the budget figures and funding details cited in the article."
       },
       {
-        "name": "Kansas Board of Cosmetology, Annual Reports",
-        "url": "https://kboc.ks.gov/resources/publications",
-        "supports": "Agency publications and annual reports for board operations and reported licensee information."
+        "name": "Kansas Board of Cosmetology, FY 2025 Budget Narrative",
+        "url": "https://budget.kansas.gov/wp-content/uploads/149-Cosmetology-Narrative-FY2025.pdf",
+        "supports": "Board operations and historical licensee information reported in the FY 2025 budget narrative."
       },
       {
         "name": "Kansas Board of Cosmetology, Statutes and Regulations",
-        "url": "https://kboc.ks.gov/resources/statutes-regulations",
+        "url": "https://www.kansas.gov/kboc/professions/cosmetology/statutes-and-regulations/",
         "supports": "Kansas cosmetology licensing statutes, regulations, and professional categories overseen by the board."
       },
       {
         "name": "Kansas Board of Barbering, Statutes",
-        "url": "https://www.kansas.gov/kbob/statutes.html",
+        "url": "https://kbob.kansas.gov/statutes/",
         "supports": "Statutory framework for the independent Kansas Board of Barbering and barber licensing."
       }
     ]
