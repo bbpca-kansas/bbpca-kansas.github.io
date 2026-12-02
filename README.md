@@ -16,6 +16,21 @@ available at:
 Open `index.html` in a web browser. The site uses static HTML, CSS, and JavaScript; no package
 installation or build step is required for the main pages.
 
+## Website search
+
+Search runs in the browser against `search-index.json` and the article and source data. Use a
+local HTTP server (for example, `python -m http.server`) to preview search; opening files directly
+may prevent the index from loading. Search terms appear in the address-bar fragment and browser
+history, but the search feature does not send them to a search provider.
+
+After changing site HTML or PDFs, stage any new pages and documents, then run
+`python scripts/build-search-index.py` from the repository root. PDF indexing requires
+`pip install pypdf==7.2.0`. Review the generated index before publishing: extracted PDF text
+can include hidden or personal information. Scanned pages without extractable text are not
+searchable. Commit the reviewed index with the content changes. Run
+`python scripts/build-search-index.py --check` to check for an outdated index; without rebuilding,
+search results may be stale. Changes made directly on GitHub also require an index update.
+
 The **From the campaign** section displays articles and infographics newest first by default.
 The index and cards can also be sorted by number or title, and page controls show nine entries per page.
 Article 30 uses its first successful website deployment time because its original posting time is unconfirmed.

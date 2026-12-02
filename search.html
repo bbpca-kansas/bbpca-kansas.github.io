@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Search the BBPCA website and its articles.">
+    <meta name="robots" content="noindex">
+    <title>Search | BBPCA</title>
+    <link rel="canonical" href="https://bbpca-kansas.github.io/search.html">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="site-search.css">
+    <script src="campaign-articles-data.js" defer></script>
+    <script src="article-sources-data.js" defer></script>
+    <script src="site-search.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <main class="legal-page" id="main">
+      <a href="./">← BBPCA home</a>
+      <h1>Search the website</h1>
+      <form class="site-search-form" role="search">
+        <label class="site-search-label" for="site-search-input">Search this website</label>
+        <input id="site-search-input" type="search" required maxlength="200" placeholder="Search this site">
+        <button type="submit">Search</button>
+      </form>
+      <noscript>JavaScript is required to search.</noscript>
+      <p id="site-search-status" role="status" aria-live="polite"></p>
+      <ul class="site-search-results" id="site-search-results"></ul>
+    </main>
+    <footer class="site-footer">
+      <a href="./">BBPCA home</a>
+      <nav class="footer-legal-links" aria-label="Legal information">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+        <a href="website-disclaimer.html">Full Website Disclaimer</a>
+      </nav>
+    </footer>
+  </body>
+</html>
