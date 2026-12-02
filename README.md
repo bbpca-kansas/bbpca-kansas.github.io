@@ -37,6 +37,18 @@ corresponding card. To generate preview pages locally, install Node.js and run
 `node scripts/generate-share-pages.cjs`; the generated `share/` directory is ignored by Git.
 Run `node --test tests/share-pages.test.cjs` to check preview generation.
 
+## Bing Webmaster Tools
+
+After deploying the site, sign in at [Bing Webmaster Tools](https://www.bing.com/webmasters/)
+and add `https://bbpca-kansas.github.io/`. If the site is already verified in Google Search
+Console, use Bing's import option to add and verify it. Otherwise, choose HTML meta tag
+verification and copy the `msvalidate.01` tag Bing provides into the `<head>` of `index.html`.
+Deploy the change, then return to Bing and select Verify. In Bing's Sitemaps section, submit
+`https://bbpca-kansas.github.io/sitemap.xml` (check whether it was already imported).
+See [Bing's verification instructions](https://www.bing.com/webmasters/help/add-and-verify-site-12184f8b).
+The sitemap lists the site's canonical content pages; the redirect and generated share-preview
+pages are excluded.
+
 The homepage shows selected news and resources. The complete searchable resource catalog and
 article-by-article citations are on `resources.html`; the publisher filter applies to resource
 cards, topic filtering narrows resource cards, and article filtering narrows article-source entries.
@@ -70,3 +82,4 @@ relationship.
 - Email: [bbpconsumeradvocates@gmail.com](mailto:bbpconsumeradvocates@gmail.com)
 - Advocacy Action Center: `advocacy-action-center.html` (nine actions link to Google Forms; `petitions.html` redirects here)
 - Facebook: [Kansas Beauty and Barber Professionals Consumer Advocates](https://www.facebook.com/people/Kansas-Beauty-and-Barber-Professionals/61594822378441/)
+- Instagram: [@ksbbpca](https://www.instagram.com/ksbbpca/)
