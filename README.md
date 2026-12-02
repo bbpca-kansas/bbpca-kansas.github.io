@@ -76,6 +76,8 @@ and [website-disclaimer.html](website-disclaimer.html), linked from site footers
 not load the site's analytics script. The footer disclaimer notes that the site does not provide
 legal or professional advice and that visiting or contacting BBPCA does not create an attorney-client
 relationship.
+The [priority polls](priority-polls.html) include a short privacy notice and link to the policy;
+update these disclosures if poll providers, storage, or data handling change.
 
 ## Contact and campaign links
 

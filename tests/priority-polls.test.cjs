@@ -9,6 +9,15 @@ const serviceText = fs.readFileSync(path.join(__dirname, '..', 'poll-service.js'
   .replace('import { firebaseConfig } from "./firebase-config.js";', 'const firebaseConfig = {};');
 const service = import(`data:text/javascript;base64,${Buffer.from(serviceText).toString('base64')}`);
 
+test('poll page links to privacy information before the voting controls', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'priority-polls.html'), 'utf8');
+  const notice = html.indexOf('<a href="privacy-policy.html">Privacy Policy</a>');
+  assert.ok(notice >= 0);
+  assert.ok(notice < html.indexOf('class="poll-controls"'));
+  assert.match(html, /Google Firebase/);
+  assert.match(html, /anonymous Firebase authentication/);
+});
+
 test('combines all sources and calculates percentages', async () => {
   const { fields, calculateResults } = await service;
   const data = Object.fromEntries(fields.map(field => [field, 0]));
