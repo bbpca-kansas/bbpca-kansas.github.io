@@ -60,6 +60,9 @@ Long plain-text blocks are displayed in shorter paragraphs when sentence segment
 Existing specially formatted articles retain their markup. Articles with source lists link directly to
 their sources and back.
 
+The founder story, full goals, and article-source lists can also be closed by clicking their expanded
+text. Links and text selection remain available, and their summary controls work with a keyboard.
+
 Each card has a copy-link button for sharing the article in Facebook, email, messages, or other
 services. Infographic cards also offer an image download. Facebook and other services decide how
 to display or cache previews.
