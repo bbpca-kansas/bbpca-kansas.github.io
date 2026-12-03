@@ -571,6 +571,7 @@ h2 em {
 }
 
 .founder-content {
+  cursor: pointer;
   max-width: 760px;
   margin: 2rem auto 0;
   padding-top: 1.75rem;
@@ -645,6 +646,7 @@ h2 em {
 }
 
 .goals-full ol {
+  cursor: pointer;
   margin: 1.5rem 0 0;
   padding-left: 1.4rem;
 }
@@ -2157,6 +2159,7 @@ h2 em {
 }
 
 .article-sources-list details {
+  cursor: pointer;
   border-top: 1px solid rgba(0, 0, 0, 0.15);
   padding: 0.85rem 0;
 }
